@@ -1,0 +1,73 @@
+﻿@page "/navigation-selector-demo"
+@page "/fr/navigation-selector-demo"
+@using Translazor.Components
+@using Translazor.Enums
+
+<TranslatedHead TitleKey="LanguageNavigationSelector.Title"
+                Title="LanguageNavigationSelector Demo"
+                MetaDescriptionKey="LanguageNavigationSelector.MetaDescription"
+                MetaDescription="Change the current language using the Translazor LanguageNavigationSelector component." />
+
+<section class="hero">
+    <p class="eyebrow">
+        <TranslatableText Key="NavigationSelectorDemo.Eyebrow"
+                          Text="Demo 2" />
+    </p>
+
+    <h1>
+        <TranslatableText Key="NavigationSelectorDemo.Title"
+                          Text="Translate the page using LanguageNavigationSelector." />
+    </h1>
+
+    <p>
+        <TranslatableText Key="NavigationSelectorDemo.Description"
+                          Text="Use language navigation links to switch between supported languages." />
+    </p>
+
+    <div class="demo-panel">
+        <label class="demo-label">
+            <TranslatableText Key="NavigationSelectorDemo.SelectLanguageLabel"
+                              Text="Available languages" />
+        </label>
+
+        <LanguageNavigationSelector DisplayMode="LanguageDisplayMode.Name" @rendermode="InteractiveServer" />
+    </div>
+</section>
+
+<section class="cards-grid">
+    <article class="card">
+        <h2>
+            <TranslatableText Key="NavigationSelectorDemo.Card1.Title"
+                              Text="Link-based switching" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="NavigationSelectorDemo.Card1.Description"
+                              Text="This option is useful when you prefer visible language links instead of a dropdown." />
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="NavigationSelectorDemo.Card2.Title"
+                              Text="Clear user experience" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="NavigationSelectorDemo.Card2.Description"
+                              Text="Visitors can immediately see which languages are available." />
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="NavigationSelectorDemo.Card3.Title"
+                              Text="Useful for public websites" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="NavigationSelectorDemo.Card3.Description"
+                              Text="Navigation links are a good fit for marketing pages, documentation sites, and content-heavy pages." />
+        </p>
+    </article>
+</section>

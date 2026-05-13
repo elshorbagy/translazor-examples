@@ -1,0 +1,36 @@
+﻿@inherits LayoutComponentBase
+
+<div class="app-shell">
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                Translazor Demo
+            </a>
+
+            <nav class="nav">
+                <a href="/">
+                    Home
+                </a>
+
+                <a href="/selector-demo">
+                    LanguageSelector
+                </a>
+
+                <a href="/navigation-selector-demo">
+                    NavigationSelector
+                </a>
+
+                <a href="/en/url-demo">
+                    FromUrl
+                </a>
+                <a href="https://translazor.com/pricing">
+                    Pricing
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        @Body
+    </main>
+</div>

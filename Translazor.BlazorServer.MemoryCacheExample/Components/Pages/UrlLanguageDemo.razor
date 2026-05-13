@@ -1,0 +1,76 @@
+﻿@page "/fr/url-demo"
+@page "/en/url-demo"
+@page "/url-demo"
+@using Translazor.Components
+
+<TranslatedHead TitleKey="UrlDemo.Title"
+                Title="URL-based Language Demo"
+                MetaDescriptionKey="UrlDemo.MetaDescription"
+                MetaDescription="Change the current language using the Translazor LanguageNavigationSelector component." />
+
+<section class="hero">
+    <p class="eyebrow">
+        <TranslatableText Key="UrlDemo.Eyebrow"
+                          Text="Demo 3" />
+    </p>
+
+    <h1>
+        <TranslatableText Key="UrlDemo.Title"
+                          Text="Translate the page using the language from the URL." />
+    </h1>
+
+    <p>
+        <TranslatableText Key="UrlDemo.Description"
+                          Text="This page uses routes such as /en/url-demo, /fr/url-demo, and /ar/url-demo. The first URL segment controls the current language." />
+    </p>
+
+    <div class="demo-panel">
+        <p class="demo-label">
+            <TranslatableText Key="UrlDemo.TryLinks"
+                              Text="Try these language-specific URLs:" />
+        </p>
+
+        <div class="language-links">
+            <a href="/en/url-demo">English</a>
+            <a href="/fr/url-demo">Français</a>
+        </div>
+    </div>
+</section>
+
+<section class="cards-grid">
+    <article class="card">
+        <h2>
+            <TranslatableText Key="UrlDemo.Card1.Title"
+                              Text="SEO-friendly URLs" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="UrlDemo.Card1.Description"
+                              Text="Language-specific routes are useful when you want each language to have its own URL." />
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="UrlDemo.Card2.Title"
+                              Text="Shareable pages" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="UrlDemo.Card2.Description"
+                              Text="Users can share a direct link to a specific language version of the page." />
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="UrlDemo.Card3.Title"
+                              Text="Better routing control" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="UrlDemo.Card3.Description"
+                              Text="The application can resolve the language from the route before rendering translated content." />
+        </p>
+    </article>
+</section>

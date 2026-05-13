@@ -1,0 +1,115 @@
+﻿@page "/"
+@using Translazor.Components
+
+<TranslatedHead TitleKey="Home.Title"
+                Title="Real-time translation for Blazor Server"
+                MetaDescriptionKey="Home.MetaDescription"
+                MetaDescription="Translate Blazor Server pages dynamically using Azure Translator and MemoryCache." />
+
+<section class="hero">
+    <p class="eyebrow">
+        <TranslatableText Key="Home.Eyebrow"
+                          Text="Blazor Server Example" />
+    </p>
+
+    <h1>
+        <TranslatableText Key="Home.Title"
+                          Text="Translate Blazor Server applications in multiple ways." />
+    </h1>
+
+    <p>
+        <TranslatableText Key="Home.Description"
+                          Text="This example demonstrates three common translation scenarios: dropdown language selection, navigation-based language selection, and URL-based language routing." />
+    </p>
+</section>
+
+<section class="cards-grid">
+    <article class="card">
+        <h2>
+            <TranslatableText Key="Home.SelectorDemo.Title"
+                              Text="LanguageSelector" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="Home.SelectorDemo.Description"
+                              Text="Use a dropdown selector to change the current language without changing the route structure." />
+        </p>
+
+        <a href="/selector-demo" class="button button-primary">
+            <TranslatableText Key="Home.SelectorDemo.Button"
+                              Text="Open demo" />
+        </a>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="Home.NavigationSelectorDemo.Title"
+                              Text="LanguageNavigationSelector" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="Home.NavigationSelectorDemo.Description"
+                              Text="Use language links to navigate between available languages." />
+        </p>
+
+        <a href="/navigation-selector-demo" class="button button-primary">
+            <TranslatableText Key="Home.NavigationSelectorDemo.Button"
+                              Text="Open demo" />
+        </a>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="Home.UrlDemo.Title"
+                              Text="URL-based language" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="Home.UrlDemo.Description"
+                              Text="Use routes such as /fr or /ar to determine the current language from the URL." />
+        </p>
+
+        <a href="/en/url-demo" class="button button-primary">
+            <TranslatableText Key="Home.UrlDemo.Button"
+                              Text="Open demo" />
+        </a>
+    </article>
+</section>
+<br />
+<section class="demo-panel">
+    <h2>
+        <TranslatableText Key="GetTranslazor.Title"
+                          Text="Use Translazor in your Blazor Server project" />
+    </h2>
+
+    <p>
+        <TranslatableText Key="GetTranslazor.Description"
+                          Text="Install Translazor, read the documentation, or choose a license for your application." />
+    </p>
+
+    <div class="actions">
+        <a href="https://translazor.com/pricing"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button button-primary">
+            <TranslatableText Key="GetTranslazor.BuyLicense"
+                              Text="Buy a license" />
+        </a>
+
+        <a href="https://docs.translazor.com"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button button-secondary">
+            <TranslatableText Key="GetTranslazor.ReadDocs"
+                              Text="Read documentation" />
+        </a>
+
+        <a href="https://www.nuget.org/packages/Translazor"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button button-secondary">
+            <TranslatableText Key="GetTranslazor.NuGet"
+                              Text="View on NuGet" />
+        </a>
+    </div>
+</section>

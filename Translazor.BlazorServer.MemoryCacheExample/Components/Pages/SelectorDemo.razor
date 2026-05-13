@@ -1,0 +1,72 @@
+﻿@page "/selector-demo"
+@using Translazor.Components
+@using Translazor.Enums
+
+<TranslatedHead TitleKey="LanguageSelector.Title"
+                Title="LanguageSelector Demo"
+                MetaDescriptionKey="LanguageSelector.MetaDescription"
+                MetaDescription="Change the current language using the Translazor LanguageSelector component." />
+
+<section class="hero">
+    <p class="eyebrow">
+        <TranslatableText Key="SelectorDemo.Eyebrow"
+                          Text="Demo 1" />
+    </p>
+
+    <h1>
+        <TranslatableText Key="SelectorDemo.Title"
+                          Text="Translate the page using LanguageSelector." />
+    </h1>
+
+    <p>
+        <TranslatableText Key="SelectorDemo.Description"
+                          Text="Select a language from the dropdown below. Translazor will translate the page content using the selected language." />
+    </p>
+
+    <div class="demo-panel">
+        <label class="demo-label">
+            <TranslatableText Key="SelectorDemo.SelectLanguageLabel"
+                              Text="Choose language" />
+        </label>
+
+        <LanguageSelector DisplayMode="LanguageDisplayMode.CodeAndName"/>
+    </div>
+</section>
+
+<section class="cards-grid">
+    <article class="card">
+        <h2>
+            <TranslatableText Key="SelectorDemo.Card1.Title"
+                              Text="Simple setup" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="SelectorDemo.Card1.Description"
+                              Text="This option is ideal when you want language switching without language-specific URLs." />
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="SelectorDemo.Card2.Title"
+                              Text="MemoryCache enabled" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="SelectorDemo.Card2.Description"
+                              Text="Translated values are cached in server memory to reduce repeated calls to the translation provider." />
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>
+            <TranslatableText Key="SelectorDemo.Card3.Title"
+                              Text="Good for dashboards" />
+        </h2>
+
+        <p>
+            <TranslatableText Key="SelectorDemo.Card3.Description"
+                              Text="A dropdown selector works well for internal tools, admin dashboards, and SaaS applications." />
+        </p>
+    </article>
+</section>
